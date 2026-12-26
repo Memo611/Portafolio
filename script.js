@@ -102,22 +102,6 @@ document.addEventListener('DOMContentLoaded', function () {
     fadeEls.forEach(el => observer.observe(el));
 
     // ============================================
-    // SKILL BARS ANIMATION
-    // ============================================
-    const skillObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.querySelectorAll('.skill-fill').forEach(fill => {
-                    setTimeout(() => fill.classList.add('animated'), 200);
-                });
-                skillObserver.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.3 });
-
-    document.querySelectorAll('.skills-category').forEach(cat => skillObserver.observe(cat));
-
-    // ============================================
     // EMAILJS CONTACT FORM
     // ============================================
     // 1. Crea una cuenta en https://www.emailjs.com

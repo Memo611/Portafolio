@@ -487,24 +487,13 @@ h1, h2 {
     display: block;
     font-weight: 600;
     font-size: 0.95rem;
-    margin-bottom: 8px;
+    margin-bottom: 4px;
     color: var(--text-light);
 }
 
-.skill-bar {
-    height: 5px;
-    background: rgba(255,255,255,0.08);
-    border-radius: 10px;
-    overflow: hidden;
-}
-.skill-fill {
-    height: 100%;
-    width: 0;
-    background: linear-gradient(90deg, var(--neon-red), var(--neon-pink));
-    border-radius: 10px;
-    transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
-}
-.skill-fill.animated { width: var(--w); }
+.skill-note { font-size: 0.88rem; line-height: 1.5; color: var(--text-dim); }
+
+.category-intro { color: var(--text-dim); max-width: 85ch; margin: -10px 0 25px; }
 
 /* ============================================
    PROJECTS SECTION
