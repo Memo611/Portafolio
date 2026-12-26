@@ -627,6 +627,19 @@ h1, h2 {
 }
 .project-desc { color: var(--text-dim); font-size: 0.9rem; line-height: 1.6; }
 
+.project-envs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; list-style: none; }
+
+.env {
+    padding: 4px 10px;
+    border: 1px dashed rgba(255, 255, 255, 0.25);
+    border-radius: 6px;
+    color: var(--text-dim);
+    font-size: 0.75rem;
+}
+
+.env-on { border: 1px solid rgba(0, 255, 136, 0.45); color: #00ff88; }
+.env-name { font-weight: 700; }
+
 /* ============================================
    CONTACT SECTION
    ============================================ */
