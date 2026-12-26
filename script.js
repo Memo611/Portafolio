@@ -118,28 +118,6 @@ document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.skills-category').forEach(cat => skillObserver.observe(cat));
 
     // ============================================
-    // PROJECT FILTER
-    // ============================================
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-            filterBtns.forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-
-            const filter = btn.dataset.filter;
-
-            projectCards.forEach(card => {
-                const category = card.dataset.category;
-                const show = filter === 'all' || category === filter;
-                card.classList.toggle('hidden', !show);
-                card.style.animation = show ? 'fadeInUp 0.5s ease both' : '';
-            });
-        });
-    });
-
-    // ============================================
     // EMAILJS CONTACT FORM
     // ============================================
     // 1. Crea una cuenta en https://www.emailjs.com

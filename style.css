@@ -511,33 +511,6 @@ h1, h2 {
    ============================================ */
 #projects { background: var(--darker-bg); }
 
-.projects-filter {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin-bottom: 50px;
-    flex-wrap: wrap;
-}
-
-.filter-btn {
-    padding: 9px 24px;
-    background: transparent;
-    color: var(--text-dim);
-    border: 1px solid rgba(255,255,255,0.1);
-    border-radius: 50px;
-    cursor: pointer;
-    font-family: "Exo 2", sans-serif;
-    font-size: 0.9rem;
-    letter-spacing: 1px;
-    transition: var(--transition);
-}
-.filter-btn:hover, .filter-btn.active {
-    background: var(--neon-red);
-    color: #000;
-    border-color: var(--neon-red);
-    font-weight: 700;
-}
-
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -556,7 +529,6 @@ h1, h2 {
     transform: translateY(-8px);
     box-shadow: 0 20px 40px rgba(255, 7, 60, 0.15);
 }
-.project-card.hidden { display: none; }
 
 .project-img {
     position: relative;
