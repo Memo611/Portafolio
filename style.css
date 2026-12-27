@@ -548,7 +548,9 @@ h1, h2 {
     opacity: 0;
     transition: var(--transition);
 }
-.project-card:hover .project-overlay { opacity: 1; }
+.project-card:hover .project-overlay,
+.project-card:focus-within .project-overlay { opacity: 1; }
+@media (hover: none) { .project-overlay { opacity: 1; } }
 
 .project-link {
     padding: 10px 20px;
